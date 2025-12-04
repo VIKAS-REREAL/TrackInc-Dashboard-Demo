@@ -342,7 +342,7 @@ ul { list-style: none; }
 
 .event-user {
     font-weight: 600;
-    font-size: 14px;
+    font-size: 14px; 
 }
 
 .event-meta {
