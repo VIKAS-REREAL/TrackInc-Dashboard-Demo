@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackInc Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="Gilroy/Gilroy-Medium.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="Gilroy/Gilroy-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <style>
+        @font-face {
+            font-family: 'Gilroy';
+            src: url('Gilroy/Gilroy-Medium.ttf') format('truetype');
+            font-weight: normal;
+        }
+        @font-face {
+            font-family: 'Gilroy';
+            src: url('Gilroy/Gilroy-Bold.ttf') format('truetype');
+            font-weight: bold;
+        }
+    </style>
+    </head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <div class="brand-logo">
+            <img src="assets/1.png" alt="TrackInc Logo">
+        </div>
+
+        <nav class="side-nav">
+            <ul>
+                <li class="nav-item nav-item--active">
+                    <a href="#">
+                        <span class="icon-placeholder"><img src="assets/dashboard-on.png" alt="logo of deshboard"></span> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <span class="icon-placeholder"><img src="assets/invoice-off.png"alt="logo of invoice"></span>
+                        Invoices
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <span class="icon-placeholder"><img src="assets/proposals-off.png" alt="logo of proposals"></span>
+                        Proposals
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <span class="icon-placeholder"><img src="assets/services-off.png" alt=" logo of services"></span>
+                        Services
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <span class="icon-placeholder"><img src="assets/transactions-off.png" alt="logo of transactions"></span>
+                        Transactions
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <span class="icon-placeholder"><img src="assets/projects-off.png" alt="logo of projects"></span>
+                        Projects
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <span class="icon-placeholder"><img src="assets/customers.png" alt="logo of customers"></span>
+                        Customers
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="side-nav-bottom">
+                <li class="nav-item">
+                    <a href="#">
+                        <span class="icon-placeholder"><img src="assets/settings-off.png" alt="logo of search"></span>
+                        Settings
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#">
+                        <span class="icon-placeholder"><img src="assets/logout-off.png" alt="logo of logout-login"></span>
+                        Log out
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        
+        <header class="top-bar">
+            <h1 class="greeting">Hi, Welcome back <span class="accent-text">Robert!</span></h1>
+            
+            <div class="top-bar-actions">
+                <div class="search-wrapper">
+                    <span class="search-icon"><img src="assets/search.png" alt=""></span>
+                    <input type="text" placeholder="Search...">
+                </div>
+                <div class="notification-icon">
+                    <img src="assets/notifications.png" alt="logo of notifications">
+                    <span class="badge-dot"></span>
+                </div>
+                <div class="user-profile">
+                    <img src="assets/avatar1.jpg" alt="avatar1 Profile">
+                </div>
+            </div>
+        </header>
+
+        <section class="finance-overview">
+            <h2 class="section-title">Finance Overview</h2>
+            <div class="cards-grid">
+                <div class="finance-card">
+                    <div class="card-data">
+                        <span class="amount">$ 2,77,120</span>
+                        <span class="label">Sales</span>
+                    </div>
+                    <div class="card-icon icon-purple"><img src="assets/2.png" alt="logo of insights"></div>
+                </div>
+                <div class="finance-card">
+                    <div class="card-data">
+                        <span class="amount">$ 60,100</span>
+                        <span class="label">Expense</span>
+                    </div>
+                    <div class="card-icon icon-red"><img src="assets/3.png" alt="logo of Expense"></div>
+                </div>
+                <div class="finance-card">
+                    <div class="card-data">
+                        <span class="amount">$ 57,230</span>
+                        <span class="label">Profit</span>
+                    </div>
+                    <div class="card-icon icon-orange"><img src="assets/4.png" alt="logo of profit"></div>
+                </div>
+                <div class="finance-card">
+                    <div class="card-data">
+                        <span class="amount">$ 1,60,124</span>
+                        <span class="label">Income</span>
+                    </div>
+                    <div class="card-icon icon-teal"><img src="assets/5.png" alt="logo of income"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="content-split-grid">
+            
+            <section class="projects-card">
+                <div class="card-header">
+                    <h3>Current Projects</h3>
+                    <button class="btn-create">Create</button>
+                </div>
+
+                <div class="responsive-table">
+                    <div class="table-header">
+                        <div>Project Name</div>
+                        <div>Customer</div>
+                        <div>Sent Date</div>
+                        <div>Amount</div>
+                        <div>Status</div>
+                    </div>
+                    
+                    <div class="table-row">
+                        <div class="col-name" data-label="Project Name">Travel app design</div>
+                        <div class="col-customer" data-label="Customer">Jacob Jones</div>
+                        <div class="col-date" data-label="Sent Date">28 Oct 2022</div>
+                        <div class="col-amount" data-label="Amount">$ 240.90</div>
+                        <div class="col-status" data-label="Status"><span class="status-badge status-sent">SENT</span></div>
+                    </div>
+                    <div class="table-row">
+                        <div class="col-name" data-label="Project Name">UX Research for Event management app</div>
+                        <div class="col-customer" data-label="Customer">Wade Warren</div>
+                        <div class="col-date" data-label="Sent Date">18 Oct 2022</div>
+                        <div class="col-amount" data-label="Amount">$ 120.00</div>
+                        <div class="col-status" data-label="Status"><span class="status-badge status-draft">DRAFT</span></div>
+                    </div>
+                     <div class="table-row">
+                        <div class="col-name" data-label="Project Name">Redesign - Food delivery app</div>
+                        <div class="col-customer" data-label="Customer">Annette Black</div>
+                        <div class="col-date" data-label="Sent Date">15 Oct 2022</div>
+                        <div class="col-amount" data-label="Amount">$ 351.00</div>
+                        <div class="col-status" data-label="Status"><span class="status-badge status-paid">PAID</span></div>
+                    </div>
+                     <div class="table-row">
+                        <div class="col-name" data-label="Project Name">Web App - Online Learning</div>
+                        <div class="col-customer" data-label="Customer">Cameron Williamson</div>
+                        <div class="col-date" data-label="Sent Date">15 Oct 2022</div>
+                        <div class="col-amount" data-label="Amount">$ 240.90</div>
+                        <div class="col-status" data-label="Status"><span class="status-badge status-paid">PAID</span></div>
+                    </div>
+                     <div class="table-row">
+                        <div class="col-name" data-label="Project Name">Railway web casestudy</div>
+                        <div class="col-customer" data-label="Customer">Robert Fox</div>
+                        <div class="col-date" data-label="Sent Date">13 Oct 2022</div>
+                        <div class="col-amount" data-label="Amount">$ 153.00</div>
+                        <div class="col-status" data-label="Status"><span class="status-badge status-sent">SENT</span></div>
+                    </div>
+                     <div class="table-row">
+                        <div class="col-name" data-label="Project Name">Responsive web design</div>
+                        <div class="col-customer" data-label="Customer">Floyd Miles</div>
+                        <div class="col-date" data-label="Sent Date">06 Oct 2022</div>
+                        <div class="col-amount" data-label="Amount">$ 140.90</div>
+                        <div class="col-status" data-label="Status"><span class="status-badge status-rejected">REJECTED</span></div>
+                    </div>
+                     <div class="table-row">
+                        <div class="col-name" data-label="Project Name">Music app design</div>
+                        <div class="col-customer" data-label="Customer">Theresa Webb</div>
+                        <div class="col-date" data-label="Sent Date">04 Oct 2022</div>
+                        <div class="col-amount" data-label="Amount">$ 345.90</div>
+                        <div class="col-status" data-label="Status"><span class="status-badge status-draft">DRAFT</span></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="events-card">
+                <h3>Events</h3>
+                <div class="events-list">
+                    <div class="event-item">
+                        <img src="assets/avatar2.png" alt="User" class="event-avatar">
+                        <div class="event-details">
+                            <p class="event-user">Wade Warren</p>
+                            <p class="event-meta">🎂 Birthday · Today</p>
+                        </div>
+                        <button class="btn-small btn-blue">Wish</button>
+                    </div>
+                    <div class="event-item">
+                        <img src="assets/avatar3.png" alt="User" class="event-avatar">
+                        <div class="event-details">
+                            <p class="event-user">Wade Warren</p>
+                            <p class="event-meta">🎉 Joining Us · Today</p>
+                        </div>
+                        <button class="btn-small btn-blue">Congratulations</button>
+                    </div>
+                     <div class="event-item">
+                        <img src="assets/avatar4.png" alt="User" class="event-avatar">
+                        <div class="event-details">
+                            <p class="event-user">James King</p>
+                            <p class="event-meta">💼 Work Anniversary · 7 September, 2022</p>
+                        </div>
+                    </div>
+                     <div class="event-item">
+                        <img src="assets/avatar1.jpg" alt="User" class="event-avatar">
+                        <div class="event-details">
+                            <p class="event-user">Adem Roem</p>
+                            <p class="event-meta">Completed Work toody</p>
+                        </div>
+                    </div>
+                     <div class="event-item">
+                        <img src="assets/avatar2.png" alt="User" class="event-avatar">
+                        <div class="event-details">
+                            <p class="event-user">Wade Warren</p>
+                            <p class="event-meta">Joining Us.</p>
+                        </div>
+                    </div>
+                     <div class="event-item">
+                        <img src="assets/avatar3.png" alt="User" class="event-avatar">
+                        <div class="event-details">
+                            <p class="event-user">Cabrie Warren</p>
+                        </div>
+                    </div>
+                     <div class="event-item">
+                        <img src="assets/avatar4.png" alt="User" class="event-avatar">
+                        <div class="event-details">
+                            <p class="event-user">Starboy</p>
+                            <p class="event-meta">Work Anniversary · 7 September, 2022</p>
+                        </div>
+                    </div>
+                     <div class="event-item">
+                        <img src="assets/avatar1.jpg" alt="User" class="event-avatar">
+                        <div class="event-details">
+                            <p class="event-user">Steven </p>
+                            <p class="event-meta">🎉 Joining Us · Today</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div> </main>
+</div>
+
+</body>
+</html>
